@@ -1,78 +1,42 @@
-# Yahoo Homepage Redesign
+# Yahoo homepage redesign
 
-> User-centered redesign of Yahoo's homepage for usability, accessibility, and personalization. High-fidelity Figma prototype validated through a focus-group study (n=7) against Nielsen's 10 heuristics.
+A redesign of Yahoo's homepage, from user research to a clickable Figma prototype and a usability study. It was a seven-person project for CSCC10 (Human-Computer Interaction) at the University of Toronto Scarborough in fall 2023.
 
----
+![New landing page with one search bar](docs/landing.png)
 
-## Overview
+[Try the prototype in Figma](https://www.figma.com/proto/DEPcmM4GFcxdBYPzVlxSwK/Yahoo-New-Design?node-id=11-2539) or [read the full report](Report.pdf).
 
-Course project for **CSCC10H3 — Human-Computer Interaction** at the University of Toronto Scarborough. The brief: choose a real-world product with usability problems, run the full user-centered design cycle, and deliver a validated prototype.
+## The problem
 
-We picked Yahoo's homepage because it embodies three issues we wanted to design around:
+Yahoo's homepage shows everything at once, has few accessibility options and looks the same for everyone. A survey with 166 responses rated Yahoo below average to average, and people preferred Google. Three interviews and a review of published research helped us narrow down what to fix.
 
-1. **Visual clutter** — too many widgets, no hierarchy
-2. **Accessibility gaps** — no easy entry into screen-reader friendliness, contrast options, etc.
-3. **Zero personalization** — every visitor sees the same page
+## What we designed
 
----
+**Accessibility setup.** It opens on the first visit and stays available in settings. It covers text size, contrast, voice and keyboard options.
 
-## Process
+![Accessibility setup](docs/accessibility-setup.png)
 
-### Phase 1 — Project proposal
-Identified Yahoo's interface as the redesign target; framed UX issues; set goals for the cycle.
+**Widgets.** The landing page keeps only the search bar. News, weather, finance and sports become widgets that you add, remove and reorder.
 
-### Phase 2 — User research
-- **Survey** with 166 responses to quantify the issues
-- **Semi-structured interviews** to surface qualitative pain points
-- **User personas** + **scenarios** + a **hierarchical task analysis** to anchor design decisions
+![Widget customization](docs/widget-customization.png)
 
-### Phase 3 — Prototype design
-Low-fidelity wireframes evolved into a high-fidelity **Figma prototype** with three new flows:
+**Search and AI chat.** A switch in the search bar changes it into a chat that can do things across Yahoo, such as writing an email.
 
-1. **Accessibility splash screen** on first launch — text size, contrast, voice, screen-reader toggles
-2. **Customizable widgets** on the home grid — pin, hide, reorder
-3. **AI-powered search assistant** — composes Yahoo Mail drafts from a single prompt
+![AI chat writing an email](docs/ai-chat.png)
 
-### Phase 4 — Usability evaluation
-- **Focus group** (7 participants, ages 16–55)
-- Evaluated against **Nielsen's 10 heuristics**
-- Documented findings, design limitations, and future work
+## What we learned
 
----
+We ran a 1.5-hour focus group with seven people aged 16 to 55 and sorted their feedback by Nielsen's usability heuristics.
 
-## Files
+- Everyone found the widgets easy to use.
+- The accessibility setup was praised, but it was hard to tell which switches were on.
+- Some people did not notice the AI switch, and **Send** and **Go to Yahoo Mail** were easy to mix up.
+- The design had no help section, which people missed.
 
-- [`Phase IV Usability Evaluation Report.pdf`](./Phase%20IV%20Usability%20Evaluation%20Report.pdf) — full write-up: literature review, methodology, results
-- [Figma prototype](https://www.figma.com/proto/DEPcmM4GFcxdBYPzVlxSwK/Yahoo-New-Design?node-id=11-2539)
+We ran out of time to change the prototype after the study. Only weather widgets work in it, and the accessibility options do not change the page. The report lists these limits and what we would do next.
 
----
+## Team
 
-## Key takeaways
+Mohammad Al-Qasem, Elena Manneh, Francis Ayyad, Arina Azmi, Masahisa Sekita, Zhao Ling Zhang and Kaven Liu.
 
-- Inclusive design earns time investment up front (the splash screen) but pays off across every subsequent session
-- Users praised the widget customization and overall navigation clarity
-- Strongest feedback gap: clearer toggle states and in-app documentation; both went on the future-work list
-
----
-
-## Course context
-
-UTSC **CSCC10H3 — Human-Computer Interaction**, 2024.
-
----
-
-## Contributors
-
-- Mohammad Al-Qasem
-- Elena Manneh
-- Francis Ayyad
-- Arina Azmi
-- Masahisa Sekita
-- Zhao Ling Zhang
-- Kaven Liu
-
----
-
-## Contact
-
-LinkedIn: [in/mohammadqasemm](https://www.linkedin.com/in/mohammadqasemm/)
+This is a student project and is not connected to Yahoo.
